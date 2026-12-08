@@ -1,7 +1,7 @@
 ---
 layout: default
 title: a cheap EC2 box for claude to break things on
-description: "Remember to spend more time building a place for your AI to write code than the time it saves you writing code"
+description: "Spend More Time Building A Place For Your AI To Code Than It Saves You"
 order: 10
 ---
 

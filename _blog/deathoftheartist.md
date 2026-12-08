@@ -1,7 +1,7 @@
 ---
 layout: default
 title: bad films and the death of an artist
-description: "David Lynch, bad art, and what good cinema actually is"
+description: "David Lynch, Bad Art, And What Good Cinema Actually Is"
 order: 8
 ---
 David Lynch passed away yesterday. Many of Lynch's films made me question what good cinema really is, what it means to consume art, and the individual understanding of art.

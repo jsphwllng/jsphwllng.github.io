@@ -1,7 +1,7 @@
 ---
 layout: default
 title: reflections on a coding bootcamp
-description: "what a 9 week Berlin bootcamp was actually like, and whether it is for you"
+description: "What A 9 Week Berlin Bootcamp Was Actually Like, And Whether It Is For You"
 order: 0
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: not closed source, not open source, but a secret third thing
-description: "An overview of how to establish an innersource project"
+description: "An Overview Of How To Establish An Innersource Project"
 order: 6
 ---
 Writing internal tools for a company is tough. Individual users and teams may have different requirements and therefore be requesting changes to the tools. This creates a large workload for the team maintaining the tool. If only there was a way that everyone could contribute to a toolset cross-functionally, cross-team and reducing silos?
