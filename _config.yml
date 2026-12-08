@@ -1,7 +1,6 @@
 title: jsphwllng
 baseurl: ""
 url: "https://josephwelling.com"
-theme: minima
 plugins:
   - jekyll-feed
 

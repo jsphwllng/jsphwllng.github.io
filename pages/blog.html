@@ -6,6 +6,6 @@ title: Blog
 <ul class="list">
   {% assign posts = site.blog | sort: 'order' | reverse %}
   {% for blog in posts %}
-  <li><a href="{{ blog.url }}">{{ blog.title | downcase }}</a></li>
+  <li><a href="{{ blog.url }}">{{ blog.title | downcase }}</a>{% if blog.description %}<br><span class="muted">{{ blog.description }}</span>{% endif %}</li>
   {% endfor %}
 </ul>

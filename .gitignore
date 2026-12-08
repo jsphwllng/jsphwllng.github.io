@@ -6,3 +6,6 @@ vendor
 .claude/
 cv.pdf
 cv/build
+og/
+favicon.png
+apple-touch-icon.png
