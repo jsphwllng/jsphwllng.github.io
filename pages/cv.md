@@ -60,7 +60,7 @@ volunteering:
       - Give 1:1 career and technical support, and organise mock interviews with industry professionals.
 skills:
   - name: Agent harness
-    items: Claude Code, AWS Bedrock, MCP, hooks, permission policies, agent sandboxing
+    items: Claude Code, AWS Bedrock, MCP, hooks, permission policies, sandboxing
   - name: Languages
     items: TypeScript, Golang, Python, Bash
   - name: Cloud/Infra
