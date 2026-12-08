@@ -1,3 +1,5 @@
+import hashlib
+import json
 import re
 from pathlib import Path
 
@@ -67,13 +69,39 @@ def favicons():
         img.save(ROOT / name, optimize=True)
 
 
+def digest(*paths):
+    h = hashlib.sha256()
+    for p in paths:
+        h.update(p.read_bytes())
+    return h.hexdigest()
+
+
 def main():
     out_dir = ROOT / "og"
     out_dir.mkdir(exist_ok=True)
+    manifest_path = ROOT / "_og/manifest.json"
+    old = json.loads(manifest_path.read_text()) if manifest_path.exists() else {}
+    generator = digest(Path(__file__), *sorted(FONTS.glob("*.ttf")))
+    new = {"generator": generator}
+    full = old.get("generator") != generator
+
     for post in sorted((ROOT / "_blog").glob("*.md")):
-        fm = yaml.safe_load(re.match(r"---\n(.*?)\n---", post.read_text(), re.S).group(1))
-        card(fm["title"], fm.get("description"), out_dir / f"{post.stem}.png")
-    favicons()
+        out = out_dir / f"{post.stem}.png"
+        new[post.stem] = digest(post)
+        if full or old.get(post.stem) != new[post.stem] or not out.exists():
+            fm = yaml.safe_load(re.match(r"---\n(.*?)\n---", post.read_text(), re.S).group(1))
+            card(fm["title"], fm.get("description"), out)
+            print(f"built og/{out.name}")
+
+    stems = {p.stem for p in (ROOT / "_blog").glob("*.md")}
+    for stale in out_dir.glob("*.png"):
+        if stale.stem not in stems:
+            stale.unlink()
+
+    if full or not (ROOT / "favicon.png").exists():
+        favicons()
+        print("built favicons")
+    manifest_path.write_text(json.dumps(new, indent=1))
 
 
 if __name__ == "__main__":
