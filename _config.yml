@@ -15,7 +15,8 @@ highlighter: null
 permalink: /:title.html
 
 exclude:
-  - cv
+  - cv/build
+  - cv/template.tex
   - Gemfile
   - Gemfile.lock
   - vendor
