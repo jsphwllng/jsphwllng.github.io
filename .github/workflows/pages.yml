@@ -54,6 +54,7 @@ jobs:
           path: |
             og
             favicon.png
+            favicon.ico
             apple-touch-icon.png
             _og/manifest.json
           key: og-${{ hashFiles('_blog/**', '_og/build.py', '_og/fonts/**') }}
@@ -69,6 +70,7 @@ jobs:
           path: |
             og
             favicon.png
+            favicon.ico
             apple-touch-icon.png
             _og/manifest.json
           key: ${{ steps.og-cache.outputs.cache-primary-key }}

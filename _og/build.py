@@ -67,6 +67,8 @@ def favicons():
         y = (size - (box[3] - box[1])) / 2 - box[1]
         d.text((x, y), "J", font=f, fill="black")
         img.save(ROOT / name, optimize=True)
+        if name == "favicon.png":
+            img.save(ROOT / "favicon.ico", sizes=[(16, 16), (32, 32), (48, 48), (64, 64)])
 
 
 def digest(*paths):
