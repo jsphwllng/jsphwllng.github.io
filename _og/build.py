@@ -54,13 +54,13 @@ def card(title, description, out):
 
 def favicons():
     for size, name in [(64, "favicon.png"), (180, "apple-touch-icon.png")]:
-        img = Image.new("RGB", (size, size), "black")
+        img = Image.new("RGB", (size, size), "white")
         d = ImageDraw.Draw(img)
-        f = font("Medium", int(size * 0.5))
+        f = font("Regular", int(size * 0.5))
         box = d.textbbox((0, 0), "jw", font=f)
         x = (size - (box[2] - box[0])) / 2 - box[0]
         y = (size - (box[3] - box[1])) / 2 - box[1]
-        d.text((x, y), "jw", font=f, fill="white")
+        d.text((x, y), "jw", font=f, fill="black")
         img.save(ROOT / name, optimize=True)
 
 
