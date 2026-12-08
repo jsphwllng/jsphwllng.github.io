@@ -31,9 +31,9 @@
     <header>
       <nav>
         <a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Joseph Welling</a>
-        <a href="/blog"{% if page.url == "/blog" or page.collection == "blog" %} aria-current="page"{% endif %}>Blog</a>
-        <a href="/contact"{% if page.url == "/contact" %} aria-current="page"{% endif %}>Contact</a>
-        <a href="/cv">CV</a>
+        <a href="/blog"{% if page.url == "/blog.html" or page.collection == "blog" %} aria-current="page"{% endif %}>Blog</a>
+        <a href="/contact"{% if page.url == "/contact.html" %} aria-current="page"{% endif %}>Contact</a>
+        <a href="/cv"{% if page.url == "/cv.html" %} aria-current="page"{% endif %}>CV</a>
       </nav>
     </header>
     <main>

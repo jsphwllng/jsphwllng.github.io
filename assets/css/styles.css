@@ -121,6 +121,25 @@ ul.list a:hover {
     text-decoration: underline;
 }
 
+.muted {
+    color: var(--muted);
+}
+
+main a.button {
+    display: inline-block;
+    padding: 6px 12px;
+    border: 1px solid var(--fg);
+    font-size: var(--xs);
+    letter-spacing: var(--track);
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+main a.button:hover {
+    background: var(--fg);
+    color: var(--bg);
+}
+
 code {
     font-size: 0.9em;
 }
