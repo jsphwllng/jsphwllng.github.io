@@ -2,8 +2,6 @@
 layout: default
 ---
 <div class="cv-page">
-<a class="button" href="/cv.pdf" target="_blank" rel="noopener">Download this CV</a>
-
 <h2>Summary</h2>
 <p>{{ page.summary }}</p>
 
@@ -24,4 +22,6 @@ layout: default
 
 <h2>Skills</h2>
 <dl class="skills">{% for s in page.skills %}<dt class="muted">{{ s.name }}</dt><dd>{{ s.items }}</dd>{% endfor %}</dl>
+
+<p class="download"><a class="button" href="/cv.pdf" target="_blank" rel="noopener">Download this CV</a></p>
 </div>

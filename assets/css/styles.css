@@ -129,6 +129,14 @@ ul.list a:hover {
     margin: 1.75rem 0 0.5rem;
 }
 
+.cv-page h2:first-child {
+    margin-top: 0;
+}
+
+.cv-page .download {
+    margin-top: 2rem;
+}
+
 .role {
     display: flex;
     flex-wrap: wrap;
