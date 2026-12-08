@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 'how to enter tech and find your first "home"'
-description: "The Slides Of A Talk That I Gave During The Unicorns In Tech 2022 Berlin Conference."
+description: "The slides of a talk that I gave during the Unicorns In Tech 2022 Berlin conference."
 order: 2
 ---
 

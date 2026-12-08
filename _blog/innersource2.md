@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "innersource: an anarchist approach to project management"
-description: "Maintaining Your Innersource Project So That Everyone Can Get Involved"
+description: "Maintaining your innersource project so that everyone can get involved"
 order: 7
 ---
 So, you have an innersource project and someone has built a feature. What now? Who owns it? Did this 10x developer just increase my workload?

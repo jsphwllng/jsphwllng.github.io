@@ -1,7 +1,7 @@
 ---
 layout: default
 title: discrimination against the LGBTQIA+ community in blood donation
-description: "Slides And Notes From A Talk I Gave At A Scout24 Blood Drive"
+description: "Slides and notes from a talk I gave at a Scout24 blood drive"
 order: 5
 ---
 The following are the slides that I presented for a blood donation drive at Scout24. The goal was to highlight how even small injustices and discrimination can have an effect on the LGBTQIA+ community. While the talk itself contains some pretty personal details for me I thought it was important to highlight this and then contrast it against the infinitely more difficult experience that transgender people have in the medical sphere.
