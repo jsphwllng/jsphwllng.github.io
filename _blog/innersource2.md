@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "innersource: an anarchist approach to project management"
+title: "Innersource: an anarchist approach to project management"
 description: "Maintaining your innersource project so that everyone can get involved"
 order: 7
 ---

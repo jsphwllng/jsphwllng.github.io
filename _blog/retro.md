@@ -1,6 +1,6 @@
 ---
 layout: default
-title: how I learned self advocacy through teaching students how to write python
+title: "How I learned self advocacy through teaching students how to write Python"
 order: 9
 description: "A ramble about boasting, my career so far, and teaching students Python"
 ---

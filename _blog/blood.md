@@ -1,6 +1,6 @@
 ---
 layout: default
-title: discrimination against the LGBTQIA+ community in blood donation
+title: "Discrimination against the LGBTQIA+ community in blood donation"
 description: "Slides and notes from a talk I gave at a Scout24 blood drive"
 order: 5
 ---

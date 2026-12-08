@@ -1,6 +1,6 @@
 ---
 layout: default
-title: how making wine made me a better software engineer
+title: "How making wine made me a better software engineer"
 description: "A tenuously linked rambling on code quality and producing wine."
 order: 3
 ---

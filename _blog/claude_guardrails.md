@@ -1,6 +1,6 @@
 ---
 layout: default
-title: harness engineering claude code
+title: "Harness engineering Claude Code"
 description: "Using Claude is easy, using it safely is more interesting"
 order: 11
 ---

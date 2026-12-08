@@ -1,6 +1,6 @@
 ---
 layout: default
-title: a cheap EC2 box for claude to break things on
+title: "A cheap EC2 box for Claude to break things on"
 description: "Spend more time building a place for your AI to code than it saves you"
 order: 10
 ---

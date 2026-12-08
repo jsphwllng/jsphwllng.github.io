@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "scoutCDK: how we solved best practice adoption"
+title: "ScoutCDK: how we solved best practice adoption"
 description: "How Scout24 got teams to actually follow infrastructure best practices"
 order: 1
 ---

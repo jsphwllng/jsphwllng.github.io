@@ -1,6 +1,6 @@
 ---
 layout: default
-title: minimal viable product kimchi
+title: "Minimal viable product kimchi"
 description: "An ugly but production ready kimchi."
 order: 4
 ---

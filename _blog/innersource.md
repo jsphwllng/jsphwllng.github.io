@@ -1,6 +1,6 @@
 ---
 layout: default
-title: not closed source, not open source, but a secret third thing
+title: "Not closed source, not open source, but a secret third thing"
 description: "An overview of how to establish an innersource project"
 order: 6
 ---
