@@ -125,6 +125,10 @@ ul.list a:hover {
     color: var(--muted);
 }
 
+.cv-page h2 {
+    margin: 1.75rem 0 0.5rem;
+}
+
 .role {
     display: flex;
     flex-wrap: wrap;
