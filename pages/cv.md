@@ -4,7 +4,7 @@ layout: default
 title: cv
 description: "Joseph Welling's CV"
 ---
-<a class="button" href="/cv.pdf" download>Download this CV</a>
+<a class="button" href="/cv.pdf" target="_blank" rel="noopener">Download this CV</a>
 
 ## Summary
 
