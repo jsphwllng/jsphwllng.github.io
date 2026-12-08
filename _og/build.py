@@ -39,7 +39,8 @@ def card(title, description, out):
     tracked(d, (PAD, PAD), "JOSEPH WELLING", font("Medium", 28), (0, 0, 0), 28 * 0.08)
     y = PAD + 80
     big = font("Medium", 60)
-    title_lines = wrap(d, title.lower(), big, W - 2 * PAD)[:3]
+    title = re.sub(r"(^|\s)(\W*)(\w)", lambda m: m[1] + m[2] + m[3].upper(), title)
+    title_lines = wrap(d, title, big, W - 2 * PAD)[:3]
     for line in title_lines:
         d.text((PAD, y), line, font=big, fill=(0, 0, 0))
         y += 76
@@ -56,11 +57,13 @@ def favicons():
     for size, name in [(64, "favicon.png"), (180, "apple-touch-icon.png")]:
         img = Image.new("RGB", (size, size), "white")
         d = ImageDraw.Draw(img)
-        f = font("Regular", int(size * 0.5))
-        box = d.textbbox((0, 0), "jw", font=f)
+        f = font("Regular", size)
+        box = d.textbbox((0, 0), "J", font=f)
+        f = font("Regular", int(size * size * 0.9 / (box[3] - box[1])))
+        box = d.textbbox((0, 0), "J", font=f)
         x = (size - (box[2] - box[0])) / 2 - box[0]
         y = (size - (box[3] - box[1])) / 2 - box[1]
-        d.text((x, y), "jw", font=f, fill="black")
+        d.text((x, y), "J", font=f, fill="black")
         img.save(ROOT / name, optimize=True)
 
 
