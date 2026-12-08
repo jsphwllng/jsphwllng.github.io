@@ -1,6 +1,7 @@
 title: jsphwllng
 baseurl: ""
 url: "https://josephwelling.com"
+description: "Joseph Welling, platform engineer in Berlin, writing about infrastructure, AI tooling and the odd kimchi recipe"
 plugins:
   - jekyll-feed
 

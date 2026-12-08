@@ -1,7 +1,15 @@
+@font-face {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("/assets/fonts/inter-regular.woff2") format("woff2");
+}
+
 :root {
     --bg: #fff;
     --fg: #000;
-    --muted: rgb(0 0 0 / 0.5);
+    --muted: rgb(0 0 0 / 0.56);
     --font: Inter, "Helvetica Neue", Arial, sans-serif;
     --xs: 0.625rem; /* 10px: nav, headings, labels */
     --sm: 0.75rem; /* 12px: body */

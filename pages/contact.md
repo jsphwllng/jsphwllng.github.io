@@ -2,6 +2,7 @@
 permalink: /contact.html
 layout: default
 title: contact
+description: "Where to find Joseph Welling online"
 ---
 
 * [github](https://github.com/jsphwllng)        

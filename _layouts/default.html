@@ -5,12 +5,12 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <!-- HTML Meta Tags -->
-    <meta name="description" content="{{ page.description }}" />
+    <meta name="description" content="{{ page.description | default: site.description }}" />
 
     <!-- Facebook Meta Tags -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="{{ page.title }}" />
-    <meta property="og:description" content="{{ page.description }}" />
+    <meta property="og:description" content="{{ page.description | default: site.description }}" />
     <meta property="og:url" content="{{ page.url | absolute_url }}" />
     {% if page.collection == "blog" %}{% capture og_image %}/og/{{ page.slug }}.png{% endcapture %}{% else %}{% assign og_image = "/static/og.png" %}{% endif %}
     <meta property="og:image" content="{{ og_image | absolute_url }}" />
@@ -21,13 +21,11 @@
     <meta property="twitter:domain" content="josephwelling.com" />
     <meta property="twitter:url" content="{{ page.url | absolute_url }}" />
     <meta name="twitter:title" content="{{ page.title }}" />
-    <meta name="twitter:description" content="{{ page.description }}" />
+    <meta name="twitter:description" content="{{ page.description | default: site.description }}" />
     <title>{{ page.title }}</title>
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap" />
+    <link rel="preload" href="/assets/fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/assets/css/styles.css" />
   </head>
   <body>
@@ -49,7 +47,8 @@
       {{ content }}
     </main>
     {% include footer.html %}
-    <script src="https://unpkg.com/mermaid@12.3.0/dist/mermaid.min.js"></script>
+    {% if content contains "language-mermaid" %}
+    <script defer src="https://unpkg.com/mermaid@12.3.0/dist/mermaid.min.js"></script>
     <script>
       document.addEventListener("DOMContentLoaded", function () {
         if (!window.mermaid) return;
@@ -57,5 +56,6 @@
         mermaid.init(undefined, document.querySelectorAll(".language-mermaid"));
       });
     </script>
+    {% endif %}
   </body>
 </html>
