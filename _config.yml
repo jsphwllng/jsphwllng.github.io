@@ -13,3 +13,9 @@ markdown: kramdown
 highlighter: null
 
 permalink: /:title.html
+
+exclude:
+  - cv
+  - Gemfile
+  - Gemfile.lock
+  - vendor

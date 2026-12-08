@@ -125,6 +125,40 @@ ul.list a:hover {
     color: var(--muted);
 }
 
+.role {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0 1em;
+    margin-top: 1.25em;
+}
+
+ul.cv {
+    list-style: none;
+    padding: 0;
+    margin: 0.25em 0 0;
+}
+
+ul.cv li {
+    padding-left: 1em;
+    text-indent: -1em;
+}
+
+ul.cv li::before {
+    content: "– ";
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 2px 1.5em;
+    margin: 0;
+}
+
+.skills dd {
+    margin: 0;
+}
+
 main a.button {
     display: inline-block;
     padding: 6px 12px;

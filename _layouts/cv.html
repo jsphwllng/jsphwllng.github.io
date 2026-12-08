@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<a class="button" href="/cv.pdf" target="_blank" rel="noopener">Download this CV</a>
+
+<h2>Summary</h2>
+<p>{{ page.summary }}</p>
+
+<h2>Work Experience</h2>
+{% for job in page.work %}
+<div class="role"><span>{{ job.role }} — {{ job.org }}</span><span class="muted">{{ job.dates }}</span></div>
+<ul class="cv">{% for b in job.bullets %}<li>{{ b }}</li>{% endfor %}</ul>
+{% endfor %}
+
+<h2>Projects &amp; Writing</h2>
+<ul class="cv">{% for p in page.projects %}<li><a href="{{ p.url }}">{{ p.name }}</a> — {{ p.text }}</li>{% endfor %}</ul>
+
+<h2>Volunteering</h2>
+{% for job in page.volunteering %}
+<div class="role"><span>{{ job.role }} — {{ job.org }}</span><span class="muted">{{ job.dates }}</span></div>
+<ul class="cv">{% for b in job.bullets %}<li>{{ b }}</li>{% endfor %}</ul>
+{% endfor %}
+
+<h2>Skills</h2>
+<dl class="skills">{% for s in page.skills %}<dt class="muted">{{ s.name }}</dt><dd>{{ s.items }}</dd>{% endfor %}</dl>

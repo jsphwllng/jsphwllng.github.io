@@ -1,0 +1,50 @@
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml pypdf
+      - run: python cv/build.py
+      - name: Compile CV PDF
+        run: |
+          curl -sSL https://github.com/tectonic-typesetting/tectonic/releases/download/tectonic%400.17.0/tectonic-0.17.0-x86_64-unknown-linux-musl.tar.gz | tar xz
+          ./tectonic cv/build/cv.tex
+          cp cv/build/cv.pdf cv.pdf
+          rm tectonic
+      - name: Check CV is one page
+        run: |
+          pages=$(python -c "import pypdf; print(len(pypdf.PdfReader('cv.pdf').pages))")
+          echo "cv.pdf has $pages page(s)"
+          [ "$pages" -eq 1 ] || { echo "::error::cv.pdf is $pages pages, it must be 1"; exit 1; }
+      - uses: actions/configure-pages@v5
+      - uses: actions/jekyll-build-pages@v1
+      - uses: actions/upload-pages-artifact@v3
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
